@@ -8,6 +8,7 @@ Charitra is a minimalist, offline-first note-taking app with Google Sign-In and 
 
 - 📄 [Privacy Policy](PRIVACY_POLICY.md)
 - 📜 [Terms and Conditions](TERMS_AND_CONDITIONS.md)
+- 🗑️ [Account & Data Deletion](ACCOUNT_DELETION.md)
 
 ## Public Links
 
@@ -15,6 +16,7 @@ Once GitHub Pages or the raw view is enabled, these documents can be linked dire
 
 - **Privacy Policy:** https://github.com/harshkathrotiya/charitraprivacy/blob/main/PRIVACY_POLICY.md
 - **Terms and Conditions:** https://github.com/harshkathrotiya/charitraprivacy/blob/main/TERMS_AND_CONDITIONS.md
+- **Account & Data Deletion:** https://github.com/harshkathrotiya/charitraprivacy/blob/main/ACCOUNT_DELETION.md
 
 ## Contact
 
